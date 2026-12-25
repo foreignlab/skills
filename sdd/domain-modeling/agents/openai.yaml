@@ -1,0 +1,6 @@
+interface:
+  display_name: "Domain Modeling"
+  short_description: "ドメインモデルを作り、磨く"
+
+policy:
+  allow_implicit_invocation: false
